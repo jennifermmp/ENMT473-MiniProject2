@@ -1,0 +1,25 @@
+world,trial,expect,planner,follower,repeat,seed,status,reason,success,time_to_goal_s,planning_time_ms,replans,planned_length_m,executed_length_m,straight_line_m,planned_mean_abs_curvature,executed_mean_abs_curvature,angular_velocity_std,angular_accel_rms,min_clearance_m,final_goal_error_m
+unreachable_goal,inside_enclosure,unreachable,astar,pure_pursuit,0,1,UNREACHABLE,NO_PATH,1,nan,53.44,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrt,pure_pursuit,0,1,UNREACHABLE,NO_PATH,1,nan,1728.34,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrt,pure_pursuit,1,2,UNREACHABLE,NO_PATH,1,nan,2111.01,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrt,pure_pursuit,2,3,UNREACHABLE,NO_PATH,1,nan,1726.07,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrtstar,pure_pursuit,0,1,UNREACHABLE,NO_PATH,1,nan,1691.72,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrtstar,pure_pursuit,1,2,UNREACHABLE,NO_PATH,1,nan,1674.27,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,rrtstar,pure_pursuit,2,3,UNREACHABLE,NO_PATH,1,nan,1578.18,0,nan,0.0,4.243,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_enclosure,unreachable,apf,-,0,1,TIMEOUT,time budget exceeded,0,nan,0.0,0,nan,4.996,4.243,nan,14.4697,1.5549,21.4129,0.166,0.84
+unreachable_goal,inside_obstacle,unreachable,astar,pure_pursuit,0,1,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrt,pure_pursuit,0,1,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrt,pure_pursuit,1,2,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrt,pure_pursuit,2,3,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrtstar,pure_pursuit,0,1,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrtstar,pure_pursuit,1,2,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,rrtstar,pure_pursuit,2,3,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,inside_obstacle,unreachable,apf,-,0,1,UNREACHABLE,goal occupied,1,nan,0.0,0,nan,0.0,3.105,nan,0.0,nan,nan,nan,nan
+unreachable_goal,beside_enclosure,reach,astar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,32.384,31.81,0,5.734,5.407,5.0,2.315,0.7934,0.1752,0.2308,0.275,0.1
+unreachable_goal,beside_enclosure,reach,rrt,pure_pursuit,0,1,SUCCEEDED,goal reached,1,46.752,14.87,0,7.416,6.751,5.0,2.4003,1.6021,0.2773,0.6343,0.275,0.099
+unreachable_goal,beside_enclosure,reach,rrt,pure_pursuit,1,2,SUCCEEDED,goal reached,1,40.032,4.99,0,6.871,6.226,5.0,2.1523,1.4074,0.2571,1.0816,0.187,0.099
+unreachable_goal,beside_enclosure,reach,rrt,pure_pursuit,2,3,SUCCEEDED,goal reached,1,39.2,11.44,0,6.559,5.94,5.0,2.1547,1.421,0.2553,0.3266,0.187,0.1
+unreachable_goal,beside_enclosure,reach,rrtstar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,30.624,1641.06,0,5.256,5.133,5.0,0.2911,0.304,0.1051,0.0992,0.166,0.099
+unreachable_goal,beside_enclosure,reach,rrtstar,pure_pursuit,1,2,SUCCEEDED,goal reached,1,30.624,1678.68,0,5.241,5.13,5.0,0.3098,0.3413,0.1014,0.0954,0.166,0.099
+unreachable_goal,beside_enclosure,reach,rrtstar,pure_pursuit,2,3,SUCCEEDED,goal reached,1,30.592,1570.13,0,5.244,5.124,5.0,0.2957,0.3286,0.1009,0.1036,0.166,0.099
+unreachable_goal,beside_enclosure,reach,apf,-,0,1,SUCCEEDED,goal reached,1,29.696,0.0,0,nan,5.287,5.0,nan,0.5604,0.2103,0.9204,0.175,0.099

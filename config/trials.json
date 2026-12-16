@@ -1,0 +1,166 @@
+{
+  "open_arena": [
+    {
+      "name": "diagonal",
+      "start": [
+        -1.8,
+        -1.8,
+        0.7853981633974483
+      ],
+      "goal": [
+        1.8,
+        1.8
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "straight_x",
+      "start": [
+        -1.9,
+        0.0,
+        0.0
+      ],
+      "goal": [
+        1.9,
+        0.0
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "turn_around",
+      "start": [
+        0.0,
+        -1.5,
+        1.5707963267948966
+      ],
+      "goal": [
+        0.5,
+        -2.0
+      ],
+      "expect": "reach"
+    }
+  ],
+  "static_obstacles": [
+    {
+      "name": "u_trap",
+      "start": [
+        -2.4,
+        0.0,
+        0.0
+      ],
+      "goal": [
+        2.4,
+        0.0
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "south_route",
+      "start": [
+        -2.4,
+        -2.4,
+        0.0
+      ],
+      "goal": [
+        2.5,
+        -0.9
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "north_route",
+      "start": [
+        -2.4,
+        2.4,
+        -0.3490658503988659
+      ],
+      "goal": [
+        2.4,
+        0.8
+      ],
+      "expect": "reach"
+    }
+  ],
+  "corridor_clutter": [
+    {
+      "name": "channel",
+      "start": [
+        -2.9,
+        -1.8,
+        1.5707963267948966
+      ],
+      "goal": [
+        -2.9,
+        1.8
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "clutter",
+      "start": [
+        -0.05,
+        -2.2,
+        0.7853981633974483
+      ],
+      "goal": [
+        3.25,
+        2.25
+      ],
+      "expect": "reach"
+    },
+    {
+      "name": "channel_door_clutter",
+      "start": [
+        -3.0,
+        2.0,
+        -1.5707963267948966
+      ],
+      "goal": [
+        3.25,
+        -2.25
+      ],
+      "expect": "reach"
+    }
+  ],
+  "unreachable_goal": [
+    {
+      "name": "inside_enclosure",
+      "start": [
+        -1.8,
+        -1.8,
+        0.7853981633974483
+      ],
+      "goal": [
+        1.2,
+        1.2
+      ],
+      "expect": "unreachable"
+    },
+    {
+      "name": "inside_obstacle",
+      "start": [
+        -1.8,
+        -1.8,
+        0.7853981633974483
+      ],
+      "goal": [
+        -1.0,
+        1.2
+      ],
+      "expect": "unreachable"
+    },
+    {
+      "name": "beside_enclosure",
+      "start": [
+        -1.8,
+        -1.8,
+        0.7853981633974483
+      ],
+      "goal": [
+        2.2,
+        1.2
+      ],
+      "expect": "reach"
+    }
+  ]
+}

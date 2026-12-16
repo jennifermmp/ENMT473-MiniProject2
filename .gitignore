@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.pytest_cache/
+logs_backup/
+logs_final_*/

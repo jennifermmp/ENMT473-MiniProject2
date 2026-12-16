@@ -1,0 +1,25 @@
+world,trial,expect,planner,follower,repeat,seed,status,reason,success,time_to_goal_s,planning_time_ms,replans,planned_length_m,executed_length_m,straight_line_m,planned_mean_abs_curvature,executed_mean_abs_curvature,angular_velocity_std,angular_accel_rms,min_clearance_m,final_goal_error_m
+corridor_clutter,channel,reach,astar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,25.696,9.71,0,4.334,4.177,3.6,1.2269,0.6448,0.1589,0.1676,0.275,0.1
+corridor_clutter,channel,reach,rrt,pure_pursuit,0,1,SUCCEEDED,goal reached,1,30.976,12.5,0,4.977,4.444,3.6,2.1735,1.6237,0.3201,0.8235,0.175,0.098
+corridor_clutter,channel,reach,rrt,pure_pursuit,1,2,SUCCEEDED,goal reached,1,30.528,200.66,0,5.117,4.519,3.6,2.5733,1.3057,0.228,0.3889,0.166,0.099
+corridor_clutter,channel,reach,rrt,pure_pursuit,2,3,SUCCEEDED,goal reached,1,30.848,69.63,0,5.12,4.634,3.6,2.4684,1.6173,0.2741,0.4041,0.246,0.099
+corridor_clutter,channel,reach,rrtstar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,24.48,1315.89,0,4.049,3.954,3.6,0.4168,0.5308,0.1262,0.1003,0.166,0.098
+corridor_clutter,channel,reach,rrtstar,pure_pursuit,1,2,SUCCEEDED,goal reached,1,24.64,1160.69,0,4.102,4.004,3.6,0.4187,0.5951,0.1291,0.0989,0.175,0.099
+corridor_clutter,channel,reach,rrtstar,pure_pursuit,2,3,SUCCEEDED,goal reached,1,24.384,1280.21,0,4.062,3.961,3.6,0.4365,0.4858,0.1228,0.101,0.187,0.1
+corridor_clutter,channel,reach,apf,-,0,1,TIMEOUT,time budget exceeded,0,nan,0.0,0,nan,2.818,3.6,nan,14.7462,1.7158,29.5392,0.175,2.392
+corridor_clutter,clutter,reach,astar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,35.328,7.32,0,6.031,5.787,5.54,1.8743,0.3677,0.1591,0.6659,0.146,0.1
+corridor_clutter,clutter,reach,rrt,pure_pursuit,0,1,SUCCEEDED,goal reached,1,39.84,3.62,0,6.816,6.151,5.54,2.1515,1.2833,0.271,0.694,0.166,0.1
+corridor_clutter,clutter,reach,rrt,pure_pursuit,1,2,SUCCEEDED,goal reached,1,36.768,2.54,0,6.392,5.926,5.54,1.7137,0.8273,0.2216,0.6855,0.125,0.099
+corridor_clutter,clutter,reach,rrt,pure_pursuit,2,3,SUCCEEDED,goal reached,1,39.36,4.68,0,6.538,6.01,5.54,1.728,0.9665,0.2302,0.7315,0.125,0.1
+corridor_clutter,clutter,reach,rrtstar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,34.656,1465.27,0,5.82,5.717,5.54,0.2276,0.3041,0.1537,0.6521,0.125,0.099
+corridor_clutter,clutter,reach,rrtstar,pure_pursuit,1,2,SUCCEEDED,goal reached,1,34.656,1246.17,0,5.828,5.708,5.54,0.2595,0.295,0.1631,0.6549,0.125,0.099
+corridor_clutter,clutter,reach,rrtstar,pure_pursuit,2,3,SUCCEEDED,goal reached,1,34.72,1512.97,0,5.82,5.712,5.54,0.3027,0.3054,0.1573,0.6523,0.125,0.098
+corridor_clutter,clutter,reach,apf,-,0,1,SUCCEEDED,goal reached,1,40.416,0.0,0,nan,6.328,5.54,nan,3.2156,0.7949,4.3128,0.116,0.098
+corridor_clutter,channel_door_clutter,reach,astar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,51.52,42.87,0,9.116,8.73,7.558,1.7916,0.8708,0.2015,0.58,0.166,0.099
+corridor_clutter,channel_door_clutter,reach,rrt,pure_pursuit,0,1,SUCCEEDED,goal reached,1,71.776,87.1,0,12.248,11.299,7.558,2.0118,1.2,0.2508,0.5701,0.166,0.1
+corridor_clutter,channel_door_clutter,reach,rrt,pure_pursuit,1,2,SUCCEEDED,goal reached,1,70.72,176.11,0,11.682,10.404,7.558,2.481,1.5398,0.2877,0.8981,0.175,0.099
+corridor_clutter,channel_door_clutter,reach,rrt,pure_pursuit,2,3,SUCCEEDED,goal reached,1,62.368,507.11,0,10.97,10.24,7.558,2.1474,1.1345,0.2408,0.5785,0.175,0.098
+corridor_clutter,channel_door_clutter,reach,rrtstar,pure_pursuit,0,1,SUCCEEDED,goal reached,1,51.104,1597.06,0,8.808,8.557,7.558,0.9464,0.8229,0.188,0.1706,0.166,0.099
+corridor_clutter,channel_door_clutter,reach,rrtstar,pure_pursuit,1,2,SUCCEEDED,goal reached,1,54.304,843.28,0,9.464,9.164,7.558,0.8676,0.7733,0.1875,0.2048,0.146,0.099
+corridor_clutter,channel_door_clutter,reach,rrtstar,pure_pursuit,2,3,SUCCEEDED,goal reached,1,53.888,892.3,0,9.364,9.186,7.558,0.5653,0.5619,0.1521,0.1361,0.166,0.099
+corridor_clutter,channel_door_clutter,reach,apf,-,0,1,STUCK,APF made no progress,0,nan,0.0,0,nan,3.36,7.558,nan,11.6843,1.0489,1.417,0.175,4.856
