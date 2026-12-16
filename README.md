@@ -27,16 +27,16 @@ mp2_webots/
 │       ├── occupancy_grid.py   map loading, costmap, collision checks          [provided]
 │       ├── visualization.py    3-D drawing + 2-D map overlay                   [provided]
 │       ├── geometry.py         small helpers                                    [provided]
-│       ├── navigator.py        supervisory state machine                        [YOU: tick()]
-│       ├── metrics.py          trial recorder [provided] + metric functions     [YOU]
+│       ├── navigator.py        supervisory state machine                        [Implemented: tick()]
+│       ├── metrics.py          trial recorder [provided] + metric functions     [Implemented]
 │       ├── planners/
 │       │   ├── base.py         GlobalPlanner / PlanResult interface             [provided]
-│       │   ├── astar.py        A*                                               [YOU]
-│       │   └── rrt.py          RRT and RRT*                                     [YOU]
-│       ├── reactive/apf.py     artificial potential field                       [YOU]
+│       │   ├── astar.py        A*                                               [Implemented]
+│       │   └── rrt.py          RRT and RRT*                                     [Implemented]
+│       ├── reactive/apf.py     artificial potential field                       [Implemented]
 │       └── local_control/
 │           ├── base.py         PathFollower interface                           [provided]
-│           ├── pure_pursuit.py pure pursuit                                     [YOU]
+│           ├── pure_pursuit.py pure pursuit                                     [Implemented]
 │           ├── pid_follower.py PID steering                                     [bonus]
 │           └── apf_follower.py APF toward a carrot on the global path           [bonus]
 └── tools/
@@ -107,7 +107,7 @@ ends in `SUCCEEDED`, or an unreachable goal ends in `UNREACHABLE`.
 ## Team Members
 
 - Jennifer Moreno
-- Ramses
+- Ramses Rojas
 
 ## Completed Implementation
 
@@ -130,7 +130,7 @@ Install the required libraries:
 
 A total of 96 experimental trials were conducted in Webots.
 
-| Planner | Correct Trials | Total Trials | Success Rate |
+| Planner | Correct Trials | Total Trials | Correct Outcome Rate |
 |---|---:|---:|---:|
 | A* | 12 | 12 | 100% |
 | RRT | 36 | 36 | 100% |
@@ -152,4 +152,3 @@ implementation files equally, with each member responsible for
 three files. We helped each other with coding, debugging,
 system integration, simulation testing, analyzing the results,
 and completing the final report.
-
